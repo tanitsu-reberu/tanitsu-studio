@@ -362,10 +362,21 @@ class Bot:
 
     def handle_update(self, update: dict) -> None:
         if "message" in update:
-            self.on_message(update["message"])
+            msg = update["message"]
+            u = msg.get("from") or {}
+            log.info(
+                "message user_id=%s username=%s chat_id=%s text=%r",
+                u.get("id"), u.get("username"), (msg.get("chat") or {}).get("id"), (msg.get("text") or "")[:80],
+            )
+            self.on_message(msg)
         elif "callback_query" in update:
-            self.on_callback(update["callback_query"])
+            cb = update["callback_query"]
+            u = cb.get("from") or {}
+            log.info("callback user_id=%s username=%s data=%r", u.get("id"), u.get("username"), (cb.get("data") or "")[:80])
+            self.on_callback(cb)
         elif "pre_checkout_query" in update:
+            u = update["pre_checkout_query"].get("from") or {}
+            log.info("pre_checkout user_id=%s payload=%r", u.get("id"), (update["pre_checkout_query"].get("invoice_payload") or "")[:60])
             self.on_pre_checkout(update["pre_checkout_query"])
 
     # ======================================================================
@@ -1305,10 +1316,14 @@ def load_env_file(path: str) -> None:
 
 
 def setup_logging(log_path: str | None = None) -> None:
-    handlers: list[logging.Handler] = [logging.StreamHandler(sys.stdout)]
+    handlers: list[logging.Handler] = []
+    if sys.stdout is not None:  # под pythonw (без консоли) поток может отсутствовать
+        handlers.append(logging.StreamHandler(sys.stdout))
     if log_path:
         os.makedirs(os.path.dirname(os.path.abspath(log_path)), exist_ok=True)
         handlers.append(logging.handlers.RotatingFileHandler(log_path, maxBytes=1_000_000, backupCount=3, encoding="utf-8"))
+    if not handlers:
+        handlers.append(logging.NullHandler())
     logging.basicConfig(
         level=logging.INFO,
         format="%(asctime)s %(levelname)s %(name)s: %(message)s",
