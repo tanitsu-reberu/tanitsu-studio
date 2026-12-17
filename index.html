@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tanitsu Studio — Roblox-игры, карты и UI под ключ за 7 дней</title>
+  <meta name="description" content="Разработка Roblox-игр под ключ: механики, экономика, магазин с Game Pass и Developer Products, мобильный UI, стилизованные карты. Прототип за 48 часов, исходники и поддержка. Цены от 2 900 ₽.">
+  <meta name="theme-color" content="#05070f">
+  <link rel="canonical" href="https://tanitsu-reberu.github.io/tanitsu-studio/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Tanitsu Studio">
+  <meta property="og:title" content="Tanitsu Studio — Roblox-игры, карты и UI под ключ">
+  <meta property="og:description" content="От идеи до публикации за 7 дней. Механики, экономика, магазин, мобильный UI и стилизованные карты. Прототип за 48 часов.">
+  <meta property="og:url" content="https://tanitsu-reberu.github.io/tanitsu-studio/">
+  <meta property="og:image" content="https://tanitsu-reberu.github.io/tanitsu-studio/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Tanitsu Studio — Roblox-игры, карты и UI под ключ">
+  <meta name="twitter:description" content="От идеи до публикации за 7 дней. Прототип за 48 часов, исходники и поддержка.">
+  <meta name="twitter:image" content="https://tanitsu-reberu.github.io/tanitsu-studio/assets/og.jpg">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Tanitsu Studio",
+    "description": "Разработка Roblox-игр, карт и интерфейсов под ключ: Luau, экономика, монетизация, мобильная адаптация.",
+    "url": "https://tanitsu-reberu.github.io/tanitsu-studio/",
+    "image": "https://tanitsu-reberu.github.io/tanitsu-studio/assets/og.jpg",
+    "priceRange": "от 1 500 ₽",
+    "areaServed": "RU",
+    "sameAs": ["https://t.me/tanitsu_studio_bot"],
+    "makesOffer": [
+      { "@type": "Offer", "name": "Механика для Roblox", "price": "2900", "priceCurrency": "RUB" },
+      { "@type": "Offer", "name": "Roblox-игра", "price": "9900", "priceCurrency": "RUB" },
+      { "@type": "Offer", "name": "Roblox-игра под ключ", "price": "19900", "priceCurrency": "RUB" },
+      { "@type": "Offer", "name": "Карта или локация", "price": "4900", "priceCurrency": "RUB" },
+      { "@type": "Offer", "name": "UI-кит для Roblox", "price": "2900", "priceCurrency": "RUB" },
+      { "@type": "Offer", "name": "Скрипт или фикс", "price": "1500", "priceCurrency": "RUB" }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+  <div class="bg-aura" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- ================= ШАПКА ================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="Tanitsu Studio — на главную">
+        <span class="logo-mark" aria-hidden="true">TS</span>
+        <span>
+          Tanitsu Studio
+          <small>Roblox-разработка</small>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#works">Работы</a></li>
+          <li><a href="#services">Услуги</a></li>
+          <li><a href="#calculator">Калькулятор</a></li>
+          <li><a href="#process">Процесс</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+        <a class="btn btn--primary btn--small" href="https://t.me/tanitsu_studio_bot?start=site" target="_blank" rel="noopener" data-bot-start="site">Обсудить проект</a>
+        <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="top">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <span class="badge"><span class="dot" aria-hidden="true"></span>Roblox-разработка под ключ · Luau · Roblox Studio</span>
+            <h1>Ваша Roblox-игра — <span class="grad-text">от идеи до релиза</span> за 7 дней</h1>
+            <p class="hero-sub">
+              Механики, экономика, магазин с Game Pass и Developer Products, мобильный интерфейс,
+              стилизованные карты и тесты в Roblox Studio. Отдаю исходники, сборку и документацию —
+              вы не привязаны к исполнителю.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn--primary" href="#calculator">
+                Рассчитать проект
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+              <a class="btn btn--ghost" href="#works">Смотреть работы</a>
+            </div>
+            <ul class="hero-trust">
+              <li>Бесплатная оценка</li>
+              <li>Фиксированная смета</li>
+              <li>Прототип за 48 часов</li>
+            </ul>
+
+            <div class="hero-stats" aria-label="Ключевые цифры">
+              <div class="stat"><b>10+</b><span>собранных проектов</span></div>
+              <div class="stat"><b>3–7</b><span>дней — типичный срок</span></div>
+              <div class="stat"><b>100%</b><span>исходников остаётся у вас</span></div>
+              <div class="stat"><b>14</b><span>дней поддержки после сдачи</span></div>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-label="Примеры работ: карта Circuit Bay, игра Промпт-Хаос и её мобильный интерфейс">
+            <div class="hv-glow" aria-hidden="true"></div>
+
+            <figure class="hv-card hv-main">
+              <img src="assets/works/circuitbay.jpg" width="1800" height="1368" alt="Стилизованный город-остров Circuit Bay с кольцевой дорогой и 12 зданиями" fetchpriority="high">
+              <figcaption>Circuit Bay <span>карта-остров</span></figcaption>
+            </figure>
+
+            <figure class="hv-card hv-sub">
+              <img src="assets/works/promptchaos-rare.jpg" width="1600" height="847" alt="Кадр из игры Промпт-Хаос: редкий дроп промпт-карты и HUD" loading="lazy">
+              <figcaption>Промпт-Хаос <span>co-op симулятор</span></figcaption>
+            </figure>
+
+            <figure class="hv-card hv-phone">
+              <img src="assets/works/promptchaos-mobile.jpg" width="349" height="756" alt="Мобильный магазин Game Pass в игре Промпт-Хаос" loading="lazy">
+            </figure>
+
+            <div class="hv-chip hv-chip--a">
+              <i aria-hidden="true">✦</i>
+              <span>17+ сценариев<small>проверено в Studio</small></span>
+            </div>
+            <div class="hv-chip hv-chip--b">
+              <i aria-hidden="true">⚡</i>
+              <span>Прототип<small>за 48 часов</small></span>
+            </div>
+            <div class="hv-chip hv-chip--c">
+              <i aria-hidden="true">◆</i>
+              <span>33 шаблона<small>в AI Core Tycoon</small></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+          <span>Luau</span><span>DataStore</span><span>ProfileService</span><span>Game Pass</span><span>Developer Products</span><span>Mobile UI</span><span>World Building</span><span>Blender-рендеры</span><span>Roblox Studio</span><span>Game Design</span>
+          <span>Luau</span><span>DataStore</span><span>ProfileService</span><span>Game Pass</span><span>Developer Products</span><span>Mobile UI</span><span>World Building</span><span>Blender-рендеры</span><span>Roblox Studio</span><span>Game Design</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= РАБОТЫ ================= -->
+    <section class="section" id="works">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">01 — Избранные работы</span>
+            <h2 class="section-title">Что уже собрано<br>и работает</h2>
+          </div>
+          <p class="section-sub">Не концепты и мокапы: реальные проекты в Roblox Studio, исходники и скриншоты. Нажмите на карточку, чтобы посмотреть детали.</p>
+        </div>
+
+        <div class="works-grid">
+          <!-- Промпт-Хаос -->
+          <article class="work-card work-card--wide reveal">
+            <button class="work-hit" type="button" data-work="promptchaos" aria-label="Открыть кейс: Промпт-Хаос — co-op симулятор для Roblox"></button>
+            <div class="work-media">
+              <span class="work-kind">Игра под ключ</span>
+              <img src="assets/works/promptchaos-rare.jpg" width="1600" height="847" alt="Промпт-Хаос: баннер редкого промпта «Кристальный страж» и игровой HUD" loading="lazy">
+              <span class="work-count">5 кадров</span>
+            </div>
+            <div class="work-body">
+              <h3 class="work-title">Промпт-Хаос <small>Co-op симулятор · мобильный и десктоп</small></h3>
+              <p class="work-desc">Игроки собирают промпт-карты, кормят ими AI-ядро, усиливают синтез в компании друзей и крадут редкие карты. 20 баз, 5 редкостей, магазин, ежедневные задания, пассивный доход и оффлайн-прогресс.</p>
+              <div class="work-metrics">
+                <span>20 баз и 5 редкостей</span>
+                <span>Кооп-синтез до 4 игроков</span>
+                <span>17+ сценариев в Studio</span>
+              </div>
+              <span class="work-open" aria-hidden="true">Открыть кейс
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </div>
+          </article>
+
+          <!-- Карты -->
+          <article class="work-card work-card--narrow reveal">
+            <button class="work-hit" type="button" data-work="maps" aria-label="Открыть кейс: Circuit Bay и Archipelago — стилизованные карты"></button>
+            <div class="work-media">
+              <span class="work-kind">Карты и лобби</span>
+              <img src="assets/works/circuitbay.jpg" width="1800" height="1368" alt="Город-остров Circuit Bay: кольцевая дорога, 12 зданий, порт и мосты" loading="lazy">
+              <span class="work-count">4 кадра</span>
+            </div>
+            <div class="work-body">
+              <h3 class="work-title">Circuit Bay и Archipelago <small>Стилизованные карты · 3D-рендер и .rbxlx</small></h3>
+              <p class="work-desc">Город-остров с кольцевой дорогой, 12 зданиями и портом — и архипелаг из 7 тематических островов вокруг хаба: неон, ретро-техно, снег, осень, сакура. Коллизии, точки спавна, оптимизация.</p>
+              <div class="work-metrics">
+                <span>8 островов и 12+ зданий</span>
+                <span>7 тем оформления</span>
+                <span>Рендеры + исходники</span>
+              </div>
+              <span class="work-open" aria-hidden="true">Открыть кейс
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </div>
+          </article>
+
+          <!-- AI Core Tycoon -->
+          <article class="work-card work-card--narrow reveal">
+            <button class="work-hit" type="button" data-work="aicore" aria-label="Открыть кейс: AI Core Tycoon — тайкун с экономикой и Rebirth"></button>
+            <div class="work-media">
+              <span class="work-kind">Тайкун · экономика</span>
+              <img src="assets/works/aicore-rebirth.jpg" width="1086" height="585" alt="AI Core Tycoon: HUD с вычислениями, банком, температурой и кнопкой «Начать Rebirth»" loading="lazy">
+              <span class="work-count">3 кадра</span>
+            </div>
+            <div class="work-body">
+              <h3 class="work-title">AI Core Tycoon <small>Тайкун · 4 уровня · 5 стадий ядра</small></h3>
+              <p class="work-desc">Лаборатория вокруг общего хаба: 33 шаблона оборудования, 19 покупок в цепочке, банк и коллектор, перегрев и охлаждение, волны вирусов, турели, исследования за IQ и Rebirth. Баланс цикла — около 43 минут.</p>
+              <div class="work-metrics">
+                <span>33 шаблона и 19 покупок</span>
+                <span>Автотесты и проверка в Studio</span>
+                <span>Мобильный HUD</span>
+              </div>
+              <span class="work-open" aria-hidden="true">Открыть кейс
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </div>
+          </article>
+
+          <!-- СКМ -->
+          <article class="work-card work-card--wide reveal">
+            <button class="work-hit" type="button" data-work="skm" aria-label="Открыть кейс: сайт промышленного сервиса СКМ"></button>
+            <div class="work-media">
+              <span class="work-kind">Веб-кейс</span>
+              <img src="assets/works/skm-site.jpg" width="1440" height="900" alt="Главная страница сайта СКМ: монтаж и обслуживание вентиляции и холодоснабжения в Москве" loading="lazy">
+              <span class="work-count">1 кадр</span>
+            </div>
+            <div class="work-body">
+              <h3 class="work-title">СКМ — сайт промышленного сервиса <small>Next.js · TypeScript · SEO · заявки в Telegram</small></h3>
+              <p class="work-desc">Не только Roblox: коммерческий сайт для компании по монтажу вентиляции и обслуживанию чиллеров. Структура услуг, SEO-страницы, формы заявки, интеграция с Telegram-ботом и snow-эффект на первом экране.</p>
+              <div class="work-metrics">
+                <span>Next.js + TypeScript</span>
+                <span>SEO и микроразметка</span>
+                <span>Живой демо-сайт</span>
+              </div>
+              <span class="work-open" aria-hidden="true">Открыть кейс
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </div>
+          </article>
+        </div>
+
+        <p class="works-note">Все проекты в портфолио сделаны мной: Roblox Studio, Blender и Next.js. Скриншоты и рендеры — настоящие кадры проектов.</p>
+      </div>
+    </section>
+
+    <!-- ================= УСЛУГИ ================= -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">02 — Услуги и цены</span>
+            <h2 class="section-title">Форматы работы<br>и стоимость</h2>
+          </div>
+          <p class="section-sub">Цены — ориентир «от». Точная смета фиксируется после короткого брифа и больше не меняется в рамках согласованного ТЗ.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-head">
+              <h3 class="service-name">Механика</h3>
+              <span class="service-days">2–3 дня</span>
+            </div>
+            <div class="service-price">от 2 900 ₽</div>
+            <p class="service-desc">Одна игровая механика под ключ — быстро проверить идею на игроках.</p>
+            <ul class="service-list">
+              <li>Сбор ресурсов, кликер, крафт, пвп-зона или ваша механика</li>
+              <li>Серверная логика и HUD</li>
+              <li>Сохранение прогресса через DataStore</li>
+              <li>Исходники и короткая инструкция</li>
+            </ul>
+            <a class="btn btn--ghost btn--wide" href="https://t.me/tanitsu_studio_bot?start=order_mech" target="_blank" rel="noopener" data-bot-start="order_mech">Заказать механику</a>
+          </article>
+
+          <article class="service-card service-card--featured reveal">
+            <span class="service-flag">Хит заказов</span>
+            <div class="service-head">
+              <h3 class="service-name">Игра</h3>
+              <span class="service-days">5–7 дней</span>
+            </div>
+            <div class="service-price">9 900 ₽</div>
+            <p class="service-desc">Играбельный плейс с полным циклом: зашёл — понял — затянуло.</p>
+            <ul class="service-list">
+              <li>Лобби, прогрессия и игровой цикл</li>
+              <li>Экономика, магазин, Game Pass и Developer Products</li>
+              <li>DataStore и защита от повторной выдачи наград</li>
+              <li>Мобильный UI и тесты в Roblox Studio</li>
+              <li>Исходники, сборка .rbxlx и документация</li>
+            </ul>
+            <a class="btn btn--amber btn--wide" href="https://t.me/tanitsu_studio_bot?start=order_game" target="_blank" rel="noopener" data-bot-start="order_game">Заказать игру</a>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-head">
+              <h3 class="service-name">Под ключ</h3>
+              <span class="service-days">7–10 дней</span>
+            </div>
+            <div class="service-price">19 900 ₽</div>
+            <p class="service-desc">Всё из пакета «Игра» плюс публикация и запуск монетизации.</p>
+            <ul class="service-list">
+              <li>Всё из пакета «Игра»</li>
+              <li>Публикация и настройка Experience в Roblox</li>
+              <li>Оформление: иконка, описание, обложка</li>
+              <li>Настройка монетизации и аналитики</li>
+              <li>14 дней поддержки после релиза</li>
+            </ul>
+            <a class="btn btn--ghost btn--wide" href="https://t.me/tanitsu_studio_bot?start=order_full" target="_blank" rel="noopener" data-bot-start="order_full">Запустить под ключ</a>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-head">
+              <h3 class="service-name">Карта / локация</h3>
+              <span class="service-days">3–7 дней</span>
+            </div>
+            <div class="service-price">от 4 900 ₽</div>
+            <p class="service-desc">Стилизованная карта, лобби или остров в едином настроении.</p>
+            <ul class="service-list">
+              <li>Здания, декор, освещение и атмосфера</li>
+              <li>Коллизии, точки спавна, зоны и подсказки</li>
+              <li>Оптимизация под мобильные устройства</li>
+              <li>Исходники .rbxlx и рендеры для анонса</li>
+            </ul>
+            <a class="btn btn--ghost btn--wide" href="https://t.me/tanitsu_studio_bot?start=order_map" target="_blank" rel="noopener" data-bot-start="order_map">Заказать карту</a>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-head">
+              <h3 class="service-name">UI-кит</h3>
+              <span class="service-days">2–3 дня</span>
+            </div>
+            <div class="service-price">2 900 ₽</div>
+            <p class="service-desc">Интерфейс, который выглядит дорого и удобен с телефона.</p>
+            <ul class="service-list">
+              <li>HUD, магазин, инвентарь, меню, уведомления</li>
+              <li>Адаптация под телефон и десктоп</li>
+              <li>Единый стиль, анимации, звуки</li>
+              <li>Готовые модули Luau для подключения</li>
+            </ul>
+            <a class="btn btn--ghost btn--wide" href="https://t.me/tanitsu_studio_bot?start=order_ui" target="_blank" rel="noopener" data-bot-start="order_ui">Заказать UI-кит</a>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-head">
+              <h3 class="service-name">Скрипт / фикс</h3>
+              <span class="service-days">1–2 дня</span>
+            </div>
+            <div class="service-price">от 1 500 ₽</div>
+            <p class="service-desc">Точечная помощь: написать, починить или ускорить.</p>
+            <ul class="service-list">
+              <li>Отдельный скрипт или доработка механики</li>
+              <li>Исправление бага с объяснением причины</li>
+              <li>Ревью вашего кода и советы по архитектуре</li>
+              <li>Правки в течение 3 дней после сдачи</li>
+            </ul>
+            <a class="btn btn--ghost btn--wide" href="https://t.me/tanitsu_studio_bot?start=order_script" target="_blank" rel="noopener" data-bot-start="order_script">Заказать скрипт</a>
+          </article>
+        </div>
+
+        <div class="services-note reveal">
+          <span><b>Оплата:</b> 50% предоплата, 50% после сдачи. Способы: перевод на карту, Telegram Stars по счёту в боте или заказ через Kwork.</span>
+          <span><b>Срочно?</b> Приоритет в очереди и срок от 48 часов — +30% к стоимости.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= КАЛЬКУЛЯТОР ================= -->
+    <section class="section" id="calculator">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">03 — Калькулятор</span>
+            <h2 class="section-title">Соберите смету<br>за 30 секунд</h2>
+          </div>
+          <p class="section-sub">Выберите пакет и дополнения — увидите ориентир по цене и срокам. Кнопка отправит готовый расчёт в Telegram-бот, где можно сразу оставить заявку.</p>
+        </div>
+
+        <div class="calc-grid reveal">
+          <div class="calc-panel">
+            <span class="calc-label" id="calcPkgLabel">1. Базовый пакет</span>
+            <div class="calc-pkgs" role="group" aria-labelledby="calcPkgLabel">
+              <button class="pkg-opt" type="button" data-pkg="mech" aria-pressed="false"><b>Механика</b><span>от 2 900 ₽ · 2–3 дня</span></button>
+              <button class="pkg-opt" type="button" data-pkg="game" aria-pressed="true"><b>Игра</b><span>9 900 ₽ · 5–7 дней</span></button>
+              <button class="pkg-opt" type="button" data-pkg="full" aria-pressed="false"><b>Под ключ</b><span>19 900 ₽ · 7–10 дней</span></button>
+              <button class="pkg-opt" type="button" data-pkg="map" aria-pressed="false"><b>Карта / локация</b><span>от 4 900 ₽ · 3–7 дней</span></button>
+              <button class="pkg-opt" type="button" data-pkg="ui" aria-pressed="false"><b>UI-кит</b><span>2 900 ₽ · 2–3 дня</span></button>
+              <button class="pkg-opt" type="button" data-pkg="script" aria-pressed="false"><b>Скрипт / фикс</b><span>от 1 500 ₽ · 1–2 дня</span></button>
+            </div>
+
+            <span class="calc-label">2. Дополнительно</span>
+            <div class="calc-addons">
+              <label class="addon-opt">
+                <input type="checkbox" data-addon="rush">
+                <span class="addon-box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#04131c" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>
+                <span class="addon-text"><b>Срочно, приоритет в очереди</b><span>+30% к цене, сроки короче на 30%</span></span>
+              </label>
+              <label class="addon-opt">
+                <input type="checkbox" data-addon="extra">
+                <span class="addon-box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#04131c" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>
+                <span class="addon-text"><b>Ещё одна механика</b><span>+2 500 ₽ · +1–2 дня</span></span>
+              </label>
+              <label class="addon-opt">
+                <input type="checkbox" data-addon="loc">
+                <span class="addon-box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#04131c" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>
+                <span class="addon-text"><b>Дополнительная локация</b><span>+3 900 ₽ · +2–4 дня</span></span>
+              </label>
+              <label class="addon-opt">
+                <input type="checkbox" data-addon="support">
+                <span class="addon-box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#04131c" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>
+                <span class="addon-text"><b>Поддержка +30 дней</b><span>+1 900 ₽ · после сдачи</span></span>
+              </label>
+            </div>
+          </div>
+
+          <aside class="calc-summary" aria-live="polite" aria-atomic="true">
+            <h3 id="calcTitle">Игра</h3>
+            <p id="calcDesc">Играбельный плейс с полным циклом и магазином.</p>
+            <div class="sum-rows" id="sumRows"></div>
+            <div class="sum-total">
+              <span>Итого, ориентир</span>
+              <b id="sumPrice">9 900 ₽</b>
+            </div>
+            <p class="sum-term">Срок: <b id="sumDays">5–7 дней</b></p>
+            <a class="btn btn--primary btn--wide" id="calcCta" href="https://t.me/tanitsu_studio_bot?start=calc_game" target="_blank" rel="noopener">
+              Отправить расчёт в Telegram
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3L10 14M21 3l-7 18-4-7-7-4z"/></svg>
+            </a>
+            <p class="calc-hint">Бот покажет расчёт и попросит описать задачу. Это ни к чему не обязывает: сначала обсуждаем, потом фиксируем смету.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ПРОЦЕСС ================= -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">04 — Процесс</span>
+            <h2 class="section-title">Как проходит<br>работа</h2>
+          </div>
+          <p class="section-sub">Пять понятных шагов без «чёрного ящика»: вы видите результат уже через 48 часов и платите вторую половину только после приёмки.</p>
+        </div>
+
+        <div class="process-grid reveal">
+          <div class="step">
+            <span class="step-num">01</span>
+            <h3>Бриф</h3>
+            <p>Пишете боту задачу и желаемый срок в свободной форме. Я задаю уточняющие вопросы и предлагаю решение.</p>
+            <small>10–15 минут</small>
+          </div>
+          <div class="step">
+            <span class="step-num">02</span>
+            <h3>Смета и план</h3>
+            <p>Фиксируем объём, цену и дату сдачи. Предоплата 50% — и я приступаю к работе.</p>
+            <small>в день обращения</small>
+          </div>
+          <div class="step">
+            <span class="step-num">03</span>
+            <h3>Прототип</h3>
+            <p>Присылаю играбельную сборку или видео первого результата. Вы видите прогресс, а не ждёте неделю.</p>
+            <small>через 48 часов</small>
+          </div>
+          <div class="step">
+            <span class="step-num">04</span>
+            <h3>Правки</h3>
+            <p>Собираю замечания одним списком и вношу две итерации правок в рамках согласованного ТЗ — без доплат.</p>
+            <small>2 итерации включены</small>
+          </div>
+          <div class="step">
+            <span class="step-num">05</span>
+            <h3>Сдача</h3>
+            <p>Отдаю исходники, .rbxlx и инструкцию. Для пакета «Под ключ» — публикую игру и настраиваю монетизацию.</p>
+            <small>+ 14 дней поддержки</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ПОЧЕМУ Я ================= -->
+    <section class="section" id="why">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">05 — Почему я</span>
+            <h2 class="section-title">Что получаете<br>помимо кода</h2>
+          </div>
+          <p class="section-sub">Игра — это не только скрипты. Важно, чтобы она не ломалась, приносила деньги и её можно было развивать без меня.</p>
+        </div>
+
+        <div class="why-grid reveal">
+          <article class="why-card">
+            <span class="why-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.6-2.9 8.2-7 10-4.1-1.8-7-5.4-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></span>
+            <h3>Серверная логика без дыр</h3>
+            <p>Экономика и награды считаются на сервере. ProcessReceipt идемпотентен: повторная выдача и читы исключены.</p>
+          </article>
+          <article class="why-card">
+            <span class="why-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6l-5 9a2 2 0 002 3h10a2 2 0 002-3l-5-9V3"/><path d="M7.5 15h9"/></svg></span>
+            <h3>Тесты в Roblox Studio</h3>
+            <p>Прогоняю сценарии в Studio: старт, покупки, кооп, редкие дропы, мобильный HUD и десктоп. Отчёт — в README.</p>
+          </article>
+          <article class="why-card">
+            <span class="why-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></span>
+            <h3>Мобильная адаптация</h3>
+            <p>Safe area, портрет и ландшафт, крупные кнопки — в игру удобно играть с телефона, а это большая часть аудитории Roblox.</p>
+          </article>
+          <article class="why-card">
+            <span class="why-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8l-5 4 5 4M16 8l5 4-5 4M13.5 5l-3 14"/></svg></span>
+            <h3>Исходники и документация</h3>
+            <p>Отдаю исходники, сборки и README: где менять цены, баланс и тексты. Вы не привязаны к исполнителю.</p>
+          </article>
+          <article class="why-card">
+            <span class="why-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span>
+            <h3>Прозрачные сроки</h3>
+            <p>Прототип через 48 часов, дата сдачи — в смете. Если меняется объём или я задерживаюсь, вы узнаёте об этом первым.</p>
+          </article>
+          <article class="why-card">
+            <span class="why-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 01-12.4 7.5L3 21l2-5.6A8.5 8.5 0 1121 11.5z"/><path d="M8.5 10.5h7M8.5 14h4.5"/></svg></span>
+            <h3>На связи 7 дней в неделю</h3>
+            <p>Отвечаю в Telegram в течение дня, голосовые и скриншоты приветствуются. После сдачи — 14 дней бесплатных правок мелких багов.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="faq-wrap">
+          <div class="faq-intro reveal">
+            <span class="eyebrow">06 — Вопросы</span>
+            <h2 class="section-title">Коротко<br>о главном</h2>
+            <p>Не нашли ответ? Напишите боту — отвечу лично и без скриптов.</p>
+            <a class="btn btn--ghost" href="https://t.me/tanitsu_studio_bot?start=faq" target="_blank" rel="noopener" data-bot-start="faq">Задать вопрос</a>
+          </div>
+
+          <div class="faq-list reveal">
+            <details class="faq-item" open>
+              <summary>Сколько будет стоить моя игра?</summary>
+              <div class="faq-answer">Ориентир — в пакетах выше: от 2 900 ₽ за одну механику до 19 900 ₽ за игру под ключ. Точная сумма зависит от объёма: опишите идею боту, и я назову цену и срок. Смета фиксируется до начала работ.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Что нужно от меня для старта?</summary>
+              <div class="faq-answer">Идея и референсы в любом виде: текст, голосовое, примеры игр. Если идеи ещё нет — помогу собрать концепт и выбрать жанр, который проще всего довести до релиза.</div>
+            </details>
+            <details class="faq-item">
+              <summary>В каком виде я получу игру?</summary>
+              <div class="faq-answer">Файл <b>.rbxlx</b> со всеми исходниками и сборкой, README с инструкцией и, для пакета «Под ключ», публикацию на вашем аккаунте Roblox с настроенным Experience. Аккаунт остаётся вашим.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Какие сроки и что если нужно срочно?</summary>
+              <div class="faq-answer">Механика — 2–3 дня, игра — 5–7 дней, под ключ — 7–10 дней, карта — 3–7 дней. Срочный заказ с приоритетом в очереди — +30% к стоимости, сроки сокращаются примерно на треть.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Вы настраиваете монетизацию?</summary>
+              <div class="faq-answer">Да. Подключаю Game Pass и Developer Products, серверную обработку чеков и защиту от повторной выдачи. Могу спроектировать экономику под донат: стартовые наборы, ускорения, косметика, пропуска — без «pay-to-win», который убивает онлайн.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Кому принадлежат права на игру?</summary>
+              <div class="faq-answer">После полной оплаты игра, исходники и все материалы — ваши. Я оставляю за собой право показать работу в портфолио; если проект закрытый — просто скажите, и он останется приватным.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Как оплатить?</summary>
+              <div class="faq-answer">50% предоплата, 50% после сдачи. Способы: перевод на карту, счёт в Telegram Stars прямо в боте или заказ через Kwork (безопасная сделка). Чек самозанятого — по запросу.</div>
+            </details>
+            <details class="faq-item">
+              <summary>А сайты и Telegram-боты вы тоже делаете?</summary>
+              <div class="faq-answer">Да, это второе направление: коммерческие сайты на Next.js, Telegram-боты и автоматизация. Пример — <a href="https://skm-industrial-demo.vercel.app/" target="_blank" rel="noopener">сайт промышленного сервиса «СКМ»</a>. Напишите боту, если задача не про Roblox.</div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CTA ================= -->
+    <section class="section cta-section" id="contact">
+      <div class="container">
+        <div class="cta-band reveal">
+          <div>
+            <span class="eyebrow">07 — Начнём</span>
+            <h2>Есть идея игры?<br>Соберу план и оценку бесплатно</h2>
+            <p>Напишите боту в Telegram: расскажите, что хотите сделать. В ответ пришлю ориентир по цене, срокам и план первого шага. Если не берусь — скажу честно и подскажу, к кому обратиться.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn--primary" href="https://t.me/tanitsu_studio_bot?start=order" target="_blank" rel="noopener" data-bot-start="order">
+              Написать боту в Telegram
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3L10 14M21 3l-7 18-4-7-7-4z"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="#calculator">Ещё раз посчитать</a>
+            <p class="cta-note">@tanitsu_studio_bot · ответ в течение дня</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= ПОДВАЛ ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a class="logo" href="#top" aria-label="Tanitsu Studio — наверх">
+            <span class="logo-mark" aria-hidden="true">TS</span>
+            <span>Tanitsu Studio<small>Roblox-разработка</small></span>
+          </a>
+          <p>Roblox-игры, карты и интерфейсы под ключ. Прототип за 48 часов, исходники остаются у вас.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Услуги</h4>
+          <ul>
+            <li><a href="#services">Игра под ключ</a></li>
+            <li><a href="#services">Механики и скрипты</a></li>
+            <li><a href="#services">Карты и локации</a></li>
+            <li><a href="#services">UI-кит</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Разделы</h4>
+          <ul>
+            <li><a href="#works">Работы</a></li>
+            <li><a href="#calculator">Калькулятор</a></li>
+            <li><a href="#process">Процесс</a></li>
+            <li><a href="#faq">Вопросы</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Связаться</h4>
+          <ul>
+            <li><a href="https://t.me/tanitsu_studio_bot" target="_blank" rel="noopener">Telegram-бот @tanitsu_studio_bot</a></li>
+            <li data-config-link="telegramOwner" hidden><a href="#" target="_blank" rel="noopener">Личный Telegram</a></li>
+            <li data-config-link="kworkUrl" hidden><a href="#" target="_blank" rel="noopener">Профиль на Kwork</a></li>
+            <li data-config-link="funpayUrl" hidden><a href="#" target="_blank" rel="noopener">Профиль на FunPay</a></li>
+            <li data-config-link="avitoUrl" hidden><a href="#" target="_blank" rel="noopener">Объявления на Avito</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year">2026</span> Tanitsu Studio. Roblox является товарным знаком Roblox Corporation; услуги оказываются независимым разработчиком и не аффилированы с Roblox Corporation.</p>
+        <p><a href="privacy.html">Политика обработки персональных данных</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= ЛАЙТБОКС ================= -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lbTitle" hidden>
+    <div class="lightbox-backdrop" data-lb-close></div>
+    <div class="lightbox-dialog" role="document">
+      <button class="lb-close" type="button" data-lb-close aria-label="Закрыть кейс">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <div class="lb-media">
+        <div class="lb-stage">
+          <img class="lb-img" id="lbImg" src="assets/works/circuitbay.jpg" alt="">
+          <button class="lb-nav prev" id="lbPrev" type="button" aria-label="Предыдущее изображение">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
+          </button>
+          <button class="lb-nav next" id="lbNext" type="button" aria-label="Следующее изображение">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+          </button>
+        </div>
+        <div class="lb-thumbs" id="lbThumbs" aria-label="Миниатюры кейса"></div>
+      </div>
+      <div class="lb-side">
+        <span class="lb-counter" id="lbCounter">01 / 05</span>
+        <h3 class="lb-title" id="lbTitle">Кейс</h3>
+        <p class="lb-desc" id="lbDesc"></p>
+        <ul class="lb-list" id="lbList"></ul>
+        <div class="lb-tags" id="lbTags"></div>
+        <a class="btn btn--primary btn--small" id="lbCta" href="https://t.me/tanitsu_studio_bot?start=order_game" target="_blank" rel="noopener">Хочу похожий проект</a>
+        <a class="btn btn--ghost btn--small" id="lbExternal" href="#" target="_blank" rel="noopener" hidden>Открыть сайт</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

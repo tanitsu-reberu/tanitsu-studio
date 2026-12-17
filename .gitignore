@@ -1,0 +1,17 @@
+# Секреты и данные
+.env
+bot/.env
+bot/data/
+*.log
+
+# Локальные рабочие материалы (не входят в публичный репозиторий)
+_work/
+marketing/
+docs/
+
+# Служебное
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db

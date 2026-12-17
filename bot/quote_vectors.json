@@ -1,0 +1,1052 @@
+[
+ {
+  "pkg": "mech",
+  "addons": [],
+  "price": 2900,
+  "min_days": 2,
+  "max_days": 3,
+  "code": "mech"
+ },
+ {
+  "pkg": "mech",
+  "addons": [
+   "rush"
+  ],
+  "price": 3770,
+  "min_days": 2,
+  "max_days": 3,
+  "code": "mech_rush"
+ },
+ {
+  "pkg": "mech",
+  "addons": [
+   "extra"
+  ],
+  "price": 5400,
+  "min_days": 3,
+  "max_days": 5,
+  "code": "mech_extra"
+ },
+ {
+  "pkg": "mech",
+  "addons": [
+   "rush",
+   "extra"
+  ],
+  "price": 6270,
+  "min_days": 3,
+  "max_days": 5,
+  "code": "mech_rush_extra"
+ },
+ {
+  "pkg": "mech",
+  "addons": [
+   "loc"
+  ],
+  "price": 6800,
+  "min_days": 4,
+  "max_days": 7,
+  "code": "mech_loc"
+ },
+ {
+  "pkg": "mech",
+  "addons": [
+   "rush",
+   "loc"
+  ],
+  "price": 7670,
+  "min_days": 4,
+  "max_days": 7,
+  "code": "mech_rush_loc"
+ },
+ {
+  "pkg": "mech",
+  "addons": [
+   "extra",
+   "loc"
+  ],
+  "price": 9300,
+  "min_days": 5,
+  "max_days": 9,
+  "code": "mech_extra_loc"
+ },
+ {
+  "pkg": "mech",
+  "addons": [
+   "rush",
+   "extra",
+   "loc"
+  ],
+  "price": 10170,
+  "min_days": 5,
+  "max_days": 9,
+  "code": "mech_rush_extra_loc"
+ },
+ {
+  "pkg": "mech",
+  "addons": [
+   "support"
+  ],
+  "price": 4800,
+  "min_days": 2,
+  "max_days": 3,
+  "code": "mech_support"
+ },
+ {
+  "pkg": "mech",
+  "addons": [
+   "rush",
+   "support"
+  ],
+  "price": 5670,
+  "min_days": 2,
+  "max_days": 3,
+  "code": "mech_rush_support"
+ },
+ {
+  "pkg": "mech",
+  "addons": [
+   "extra",
+   "support"
+  ],
+  "price": 7300,
+  "min_days": 3,
+  "max_days": 5,
+  "code": "mech_extra_support"
+ },
+ {
+  "pkg": "mech",
+  "addons": [
+   "rush",
+   "extra",
+   "support"
+  ],
+  "price": 8170,
+  "min_days": 3,
+  "max_days": 5,
+  "code": "mech_rush_extra_support"
+ },
+ {
+  "pkg": "mech",
+  "addons": [
+   "loc",
+   "support"
+  ],
+  "price": 8700,
+  "min_days": 4,
+  "max_days": 7,
+  "code": "mech_loc_support"
+ },
+ {
+  "pkg": "mech",
+  "addons": [
+   "rush",
+   "loc",
+   "support"
+  ],
+  "price": 9570,
+  "min_days": 4,
+  "max_days": 7,
+  "code": "mech_rush_loc_support"
+ },
+ {
+  "pkg": "mech",
+  "addons": [
+   "extra",
+   "loc",
+   "support"
+  ],
+  "price": 11200,
+  "min_days": 5,
+  "max_days": 9,
+  "code": "mech_extra_loc_support"
+ },
+ {
+  "pkg": "mech",
+  "addons": [
+   "rush",
+   "extra",
+   "loc",
+   "support"
+  ],
+  "price": 12070,
+  "min_days": 5,
+  "max_days": 9,
+  "code": "mech_rush_extra_loc_support"
+ },
+ {
+  "pkg": "game",
+  "addons": [],
+  "price": 9900,
+  "min_days": 5,
+  "max_days": 7,
+  "code": "game"
+ },
+ {
+  "pkg": "game",
+  "addons": [
+   "rush"
+  ],
+  "price": 12870,
+  "min_days": 4,
+  "max_days": 5,
+  "code": "game_rush"
+ },
+ {
+  "pkg": "game",
+  "addons": [
+   "extra"
+  ],
+  "price": 12400,
+  "min_days": 6,
+  "max_days": 9,
+  "code": "game_extra"
+ },
+ {
+  "pkg": "game",
+  "addons": [
+   "rush",
+   "extra"
+  ],
+  "price": 15370,
+  "min_days": 5,
+  "max_days": 7,
+  "code": "game_rush_extra"
+ },
+ {
+  "pkg": "game",
+  "addons": [
+   "loc"
+  ],
+  "price": 13800,
+  "min_days": 7,
+  "max_days": 11,
+  "code": "game_loc"
+ },
+ {
+  "pkg": "game",
+  "addons": [
+   "rush",
+   "loc"
+  ],
+  "price": 16770,
+  "min_days": 6,
+  "max_days": 9,
+  "code": "game_rush_loc"
+ },
+ {
+  "pkg": "game",
+  "addons": [
+   "extra",
+   "loc"
+  ],
+  "price": 16300,
+  "min_days": 8,
+  "max_days": 13,
+  "code": "game_extra_loc"
+ },
+ {
+  "pkg": "game",
+  "addons": [
+   "rush",
+   "extra",
+   "loc"
+  ],
+  "price": 19270,
+  "min_days": 7,
+  "max_days": 11,
+  "code": "game_rush_extra_loc"
+ },
+ {
+  "pkg": "game",
+  "addons": [
+   "support"
+  ],
+  "price": 11800,
+  "min_days": 5,
+  "max_days": 7,
+  "code": "game_support"
+ },
+ {
+  "pkg": "game",
+  "addons": [
+   "rush",
+   "support"
+  ],
+  "price": 14770,
+  "min_days": 4,
+  "max_days": 5,
+  "code": "game_rush_support"
+ },
+ {
+  "pkg": "game",
+  "addons": [
+   "extra",
+   "support"
+  ],
+  "price": 14300,
+  "min_days": 6,
+  "max_days": 9,
+  "code": "game_extra_support"
+ },
+ {
+  "pkg": "game",
+  "addons": [
+   "rush",
+   "extra",
+   "support"
+  ],
+  "price": 17270,
+  "min_days": 5,
+  "max_days": 7,
+  "code": "game_rush_extra_support"
+ },
+ {
+  "pkg": "game",
+  "addons": [
+   "loc",
+   "support"
+  ],
+  "price": 15700,
+  "min_days": 7,
+  "max_days": 11,
+  "code": "game_loc_support"
+ },
+ {
+  "pkg": "game",
+  "addons": [
+   "rush",
+   "loc",
+   "support"
+  ],
+  "price": 18670,
+  "min_days": 6,
+  "max_days": 9,
+  "code": "game_rush_loc_support"
+ },
+ {
+  "pkg": "game",
+  "addons": [
+   "extra",
+   "loc",
+   "support"
+  ],
+  "price": 18200,
+  "min_days": 8,
+  "max_days": 13,
+  "code": "game_extra_loc_support"
+ },
+ {
+  "pkg": "game",
+  "addons": [
+   "rush",
+   "extra",
+   "loc",
+   "support"
+  ],
+  "price": 21170,
+  "min_days": 7,
+  "max_days": 11,
+  "code": "game_rush_extra_loc_support"
+ },
+ {
+  "pkg": "full",
+  "addons": [],
+  "price": 19900,
+  "min_days": 7,
+  "max_days": 10,
+  "code": "full"
+ },
+ {
+  "pkg": "full",
+  "addons": [
+   "rush"
+  ],
+  "price": 25870,
+  "min_days": 5,
+  "max_days": 7,
+  "code": "full_rush"
+ },
+ {
+  "pkg": "full",
+  "addons": [
+   "extra"
+  ],
+  "price": 22400,
+  "min_days": 8,
+  "max_days": 12,
+  "code": "full_extra"
+ },
+ {
+  "pkg": "full",
+  "addons": [
+   "rush",
+   "extra"
+  ],
+  "price": 28370,
+  "min_days": 6,
+  "max_days": 9,
+  "code": "full_rush_extra"
+ },
+ {
+  "pkg": "full",
+  "addons": [
+   "loc"
+  ],
+  "price": 23800,
+  "min_days": 9,
+  "max_days": 14,
+  "code": "full_loc"
+ },
+ {
+  "pkg": "full",
+  "addons": [
+   "rush",
+   "loc"
+  ],
+  "price": 29770,
+  "min_days": 7,
+  "max_days": 11,
+  "code": "full_rush_loc"
+ },
+ {
+  "pkg": "full",
+  "addons": [
+   "extra",
+   "loc"
+  ],
+  "price": 26300,
+  "min_days": 10,
+  "max_days": 16,
+  "code": "full_extra_loc"
+ },
+ {
+  "pkg": "full",
+  "addons": [
+   "rush",
+   "extra",
+   "loc"
+  ],
+  "price": 32270,
+  "min_days": 8,
+  "max_days": 13,
+  "code": "full_rush_extra_loc"
+ },
+ {
+  "pkg": "full",
+  "addons": [
+   "support"
+  ],
+  "price": 21800,
+  "min_days": 7,
+  "max_days": 10,
+  "code": "full_support"
+ },
+ {
+  "pkg": "full",
+  "addons": [
+   "rush",
+   "support"
+  ],
+  "price": 27770,
+  "min_days": 5,
+  "max_days": 7,
+  "code": "full_rush_support"
+ },
+ {
+  "pkg": "full",
+  "addons": [
+   "extra",
+   "support"
+  ],
+  "price": 24300,
+  "min_days": 8,
+  "max_days": 12,
+  "code": "full_extra_support"
+ },
+ {
+  "pkg": "full",
+  "addons": [
+   "rush",
+   "extra",
+   "support"
+  ],
+  "price": 30270,
+  "min_days": 6,
+  "max_days": 9,
+  "code": "full_rush_extra_support"
+ },
+ {
+  "pkg": "full",
+  "addons": [
+   "loc",
+   "support"
+  ],
+  "price": 25700,
+  "min_days": 9,
+  "max_days": 14,
+  "code": "full_loc_support"
+ },
+ {
+  "pkg": "full",
+  "addons": [
+   "rush",
+   "loc",
+   "support"
+  ],
+  "price": 31670,
+  "min_days": 7,
+  "max_days": 11,
+  "code": "full_rush_loc_support"
+ },
+ {
+  "pkg": "full",
+  "addons": [
+   "extra",
+   "loc",
+   "support"
+  ],
+  "price": 28200,
+  "min_days": 10,
+  "max_days": 16,
+  "code": "full_extra_loc_support"
+ },
+ {
+  "pkg": "full",
+  "addons": [
+   "rush",
+   "extra",
+   "loc",
+   "support"
+  ],
+  "price": 34170,
+  "min_days": 8,
+  "max_days": 13,
+  "code": "full_rush_extra_loc_support"
+ },
+ {
+  "pkg": "map",
+  "addons": [],
+  "price": 4900,
+  "min_days": 3,
+  "max_days": 7,
+  "code": "map"
+ },
+ {
+  "pkg": "map",
+  "addons": [
+   "rush"
+  ],
+  "price": 6370,
+  "min_days": 3,
+  "max_days": 5,
+  "code": "map_rush"
+ },
+ {
+  "pkg": "map",
+  "addons": [
+   "extra"
+  ],
+  "price": 7400,
+  "min_days": 4,
+  "max_days": 9,
+  "code": "map_extra"
+ },
+ {
+  "pkg": "map",
+  "addons": [
+   "rush",
+   "extra"
+  ],
+  "price": 8870,
+  "min_days": 4,
+  "max_days": 7,
+  "code": "map_rush_extra"
+ },
+ {
+  "pkg": "map",
+  "addons": [
+   "loc"
+  ],
+  "price": 8800,
+  "min_days": 5,
+  "max_days": 11,
+  "code": "map_loc"
+ },
+ {
+  "pkg": "map",
+  "addons": [
+   "rush",
+   "loc"
+  ],
+  "price": 10270,
+  "min_days": 5,
+  "max_days": 9,
+  "code": "map_rush_loc"
+ },
+ {
+  "pkg": "map",
+  "addons": [
+   "extra",
+   "loc"
+  ],
+  "price": 11300,
+  "min_days": 6,
+  "max_days": 13,
+  "code": "map_extra_loc"
+ },
+ {
+  "pkg": "map",
+  "addons": [
+   "rush",
+   "extra",
+   "loc"
+  ],
+  "price": 12770,
+  "min_days": 6,
+  "max_days": 11,
+  "code": "map_rush_extra_loc"
+ },
+ {
+  "pkg": "map",
+  "addons": [
+   "support"
+  ],
+  "price": 6800,
+  "min_days": 3,
+  "max_days": 7,
+  "code": "map_support"
+ },
+ {
+  "pkg": "map",
+  "addons": [
+   "rush",
+   "support"
+  ],
+  "price": 8270,
+  "min_days": 3,
+  "max_days": 5,
+  "code": "map_rush_support"
+ },
+ {
+  "pkg": "map",
+  "addons": [
+   "extra",
+   "support"
+  ],
+  "price": 9300,
+  "min_days": 4,
+  "max_days": 9,
+  "code": "map_extra_support"
+ },
+ {
+  "pkg": "map",
+  "addons": [
+   "rush",
+   "extra",
+   "support"
+  ],
+  "price": 10770,
+  "min_days": 4,
+  "max_days": 7,
+  "code": "map_rush_extra_support"
+ },
+ {
+  "pkg": "map",
+  "addons": [
+   "loc",
+   "support"
+  ],
+  "price": 10700,
+  "min_days": 5,
+  "max_days": 11,
+  "code": "map_loc_support"
+ },
+ {
+  "pkg": "map",
+  "addons": [
+   "rush",
+   "loc",
+   "support"
+  ],
+  "price": 12170,
+  "min_days": 5,
+  "max_days": 9,
+  "code": "map_rush_loc_support"
+ },
+ {
+  "pkg": "map",
+  "addons": [
+   "extra",
+   "loc",
+   "support"
+  ],
+  "price": 13200,
+  "min_days": 6,
+  "max_days": 13,
+  "code": "map_extra_loc_support"
+ },
+ {
+  "pkg": "map",
+  "addons": [
+   "rush",
+   "extra",
+   "loc",
+   "support"
+  ],
+  "price": 14670,
+  "min_days": 6,
+  "max_days": 11,
+  "code": "map_rush_extra_loc_support"
+ },
+ {
+  "pkg": "ui",
+  "addons": [],
+  "price": 2900,
+  "min_days": 2,
+  "max_days": 3,
+  "code": "ui"
+ },
+ {
+  "pkg": "ui",
+  "addons": [
+   "rush"
+  ],
+  "price": 3770,
+  "min_days": 2,
+  "max_days": 3,
+  "code": "ui_rush"
+ },
+ {
+  "pkg": "ui",
+  "addons": [
+   "extra"
+  ],
+  "price": 5400,
+  "min_days": 3,
+  "max_days": 5,
+  "code": "ui_extra"
+ },
+ {
+  "pkg": "ui",
+  "addons": [
+   "rush",
+   "extra"
+  ],
+  "price": 6270,
+  "min_days": 3,
+  "max_days": 5,
+  "code": "ui_rush_extra"
+ },
+ {
+  "pkg": "ui",
+  "addons": [
+   "loc"
+  ],
+  "price": 6800,
+  "min_days": 4,
+  "max_days": 7,
+  "code": "ui_loc"
+ },
+ {
+  "pkg": "ui",
+  "addons": [
+   "rush",
+   "loc"
+  ],
+  "price": 7670,
+  "min_days": 4,
+  "max_days": 7,
+  "code": "ui_rush_loc"
+ },
+ {
+  "pkg": "ui",
+  "addons": [
+   "extra",
+   "loc"
+  ],
+  "price": 9300,
+  "min_days": 5,
+  "max_days": 9,
+  "code": "ui_extra_loc"
+ },
+ {
+  "pkg": "ui",
+  "addons": [
+   "rush",
+   "extra",
+   "loc"
+  ],
+  "price": 10170,
+  "min_days": 5,
+  "max_days": 9,
+  "code": "ui_rush_extra_loc"
+ },
+ {
+  "pkg": "ui",
+  "addons": [
+   "support"
+  ],
+  "price": 4800,
+  "min_days": 2,
+  "max_days": 3,
+  "code": "ui_support"
+ },
+ {
+  "pkg": "ui",
+  "addons": [
+   "rush",
+   "support"
+  ],
+  "price": 5670,
+  "min_days": 2,
+  "max_days": 3,
+  "code": "ui_rush_support"
+ },
+ {
+  "pkg": "ui",
+  "addons": [
+   "extra",
+   "support"
+  ],
+  "price": 7300,
+  "min_days": 3,
+  "max_days": 5,
+  "code": "ui_extra_support"
+ },
+ {
+  "pkg": "ui",
+  "addons": [
+   "rush",
+   "extra",
+   "support"
+  ],
+  "price": 8170,
+  "min_days": 3,
+  "max_days": 5,
+  "code": "ui_rush_extra_support"
+ },
+ {
+  "pkg": "ui",
+  "addons": [
+   "loc",
+   "support"
+  ],
+  "price": 8700,
+  "min_days": 4,
+  "max_days": 7,
+  "code": "ui_loc_support"
+ },
+ {
+  "pkg": "ui",
+  "addons": [
+   "rush",
+   "loc",
+   "support"
+  ],
+  "price": 9570,
+  "min_days": 4,
+  "max_days": 7,
+  "code": "ui_rush_loc_support"
+ },
+ {
+  "pkg": "ui",
+  "addons": [
+   "extra",
+   "loc",
+   "support"
+  ],
+  "price": 11200,
+  "min_days": 5,
+  "max_days": 9,
+  "code": "ui_extra_loc_support"
+ },
+ {
+  "pkg": "ui",
+  "addons": [
+   "rush",
+   "extra",
+   "loc",
+   "support"
+  ],
+  "price": 12070,
+  "min_days": 5,
+  "max_days": 9,
+  "code": "ui_rush_extra_loc_support"
+ },
+ {
+  "pkg": "script",
+  "addons": [],
+  "price": 1500,
+  "min_days": 1,
+  "max_days": 2,
+  "code": "script"
+ },
+ {
+  "pkg": "script",
+  "addons": [
+   "rush"
+  ],
+  "price": 1950,
+  "min_days": 1,
+  "max_days": 2,
+  "code": "script_rush"
+ },
+ {
+  "pkg": "script",
+  "addons": [
+   "extra"
+  ],
+  "price": 4000,
+  "min_days": 2,
+  "max_days": 4,
+  "code": "script_extra"
+ },
+ {
+  "pkg": "script",
+  "addons": [
+   "rush",
+   "extra"
+  ],
+  "price": 4450,
+  "min_days": 2,
+  "max_days": 4,
+  "code": "script_rush_extra"
+ },
+ {
+  "pkg": "script",
+  "addons": [
+   "loc"
+  ],
+  "price": 5400,
+  "min_days": 3,
+  "max_days": 6,
+  "code": "script_loc"
+ },
+ {
+  "pkg": "script",
+  "addons": [
+   "rush",
+   "loc"
+  ],
+  "price": 5850,
+  "min_days": 3,
+  "max_days": 6,
+  "code": "script_rush_loc"
+ },
+ {
+  "pkg": "script",
+  "addons": [
+   "extra",
+   "loc"
+  ],
+  "price": 7900,
+  "min_days": 4,
+  "max_days": 8,
+  "code": "script_extra_loc"
+ },
+ {
+  "pkg": "script",
+  "addons": [
+   "rush",
+   "extra",
+   "loc"
+  ],
+  "price": 8350,
+  "min_days": 4,
+  "max_days": 8,
+  "code": "script_rush_extra_loc"
+ },
+ {
+  "pkg": "script",
+  "addons": [
+   "support"
+  ],
+  "price": 3400,
+  "min_days": 1,
+  "max_days": 2,
+  "code": "script_support"
+ },
+ {
+  "pkg": "script",
+  "addons": [
+   "rush",
+   "support"
+  ],
+  "price": 3850,
+  "min_days": 1,
+  "max_days": 2,
+  "code": "script_rush_support"
+ },
+ {
+  "pkg": "script",
+  "addons": [
+   "extra",
+   "support"
+  ],
+  "price": 5900,
+  "min_days": 2,
+  "max_days": 4,
+  "code": "script_extra_support"
+ },
+ {
+  "pkg": "script",
+  "addons": [
+   "rush",
+   "extra",
+   "support"
+  ],
+  "price": 6350,
+  "min_days": 2,
+  "max_days": 4,
+  "code": "script_rush_extra_support"
+ },
+ {
+  "pkg": "script",
+  "addons": [
+   "loc",
+   "support"
+  ],
+  "price": 7300,
+  "min_days": 3,
+  "max_days": 6,
+  "code": "script_loc_support"
+ },
+ {
+  "pkg": "script",
+  "addons": [
+   "rush",
+   "loc",
+   "support"
+  ],
+  "price": 7750,
+  "min_days": 3,
+  "max_days": 6,
+  "code": "script_rush_loc_support"
+ },
+ {
+  "pkg": "script",
+  "addons": [
+   "extra",
+   "loc",
+   "support"
+  ],
+  "price": 9800,
+  "min_days": 4,
+  "max_days": 8,
+  "code": "script_extra_loc_support"
+ },
+ {
+  "pkg": "script",
+  "addons": [
+   "rush",
+   "extra",
+   "loc",
+   "support"
+  ],
+  "price": 10250,
+  "min_days": 4,
+  "max_days": 8,
+  "code": "script_rush_extra_loc_support"
+ }
+]
